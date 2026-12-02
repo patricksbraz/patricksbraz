@@ -105,35 +105,44 @@ cartao(
 )
 
 # Cabeçalho
-cab = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="250" viewBox="0 0 {W} 250" font-family="{FONTE}">
+cab = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="200" viewBox="0 0 {W} 200" font-family="{FONTE}">
   <defs>
     <radialGradient id="a" cx="12%" cy="10%" r="55%"><stop offset="0" stop-color="#10b981" stop-opacity=".45"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
     <radialGradient id="b" cx="55%" cy="120%" r="55%"><stop offset="0" stop-color="#2f7dc0" stop-opacity=".45"/><stop offset="1" stop-color="#2f7dc0" stop-opacity="0"/></radialGradient>
     <radialGradient id="d" cx="95%" cy="15%" r="50%"><stop offset="0" stop-color="#0d6d8f" stop-opacity=".6"/><stop offset="1" stop-color="#0d6d8f" stop-opacity="0"/></radialGradient>
     <pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".06"/></pattern>
-    <clipPath id="c"><rect width="{W}" height="250" rx="18"/></clipPath>
+    <clipPath id="c"><rect width="{W}" height="200" rx="18"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="{W}" height="250" fill="#0d1117"/>
-    <rect width="{W}" height="250" fill="url(#p)"/>
-    <rect width="{W}" height="250" fill="url(#a)"/><rect width="{W}" height="250" fill="url(#b)"/><rect width="{W}" height="250" fill="url(#d)"/>
+    <rect width="{W}" height="200" fill="#0d1117"/>
+    <rect width="{W}" height="200" fill="url(#p)"/>
+    <rect width="{W}" height="200" fill="url(#a)"/><rect width="{W}" height="200" fill="url(#b)"/><rect width="{W}" height="200" fill="url(#d)"/>
   </g>
-  <rect x=".5" y=".5" width="{W - 1}" height="249" rx="18" fill="none" stroke="#30363d"/>
-  <text x="440" y="92" text-anchor="middle" font-size="44" font-weight="800" fill="#f0f6fc" letter-spacing="-.5">Olá, eu sou o <tspan fill="#34d399">Patrick</tspan></text>
-  <text x="440" y="128" text-anchor="middle" font-size="19" font-weight="600" fill="#c9d1d9">Desenvolvedor .NET · Web e Mobile</text>
-  <text x="440" y="156" text-anchor="middle" font-size="15" fill="#8b949e">Crio produtos de ponta a ponta: do banco de dados à loja de aplicativos.</text>
-  <g font-size="13" font-weight="600" text-anchor="middle">
-    <rect x="214" y="182" width="140" height="30" rx="15" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".6"/>
-    <text x="284" y="202" fill="#34d399">Império Finanças</text>
-    <rect x="370" y="182" width="140" height="30" rx="15" fill="#4c9ee8" fill-opacity=".14" stroke="#4c9ee8" stroke-opacity=".6"/>
-    <text x="440" y="202" fill="#4c9ee8">Preço no Posto</text>
-    <rect x="526" y="182" width="140" height="30" rx="15" fill="#3ccf86" fill-opacity=".14" stroke="#3ccf86" stroke-opacity=".6"/>
-    <text x="596" y="202" fill="#3ccf86">Discipline-se</text>
-  </g>
+  <rect x=".5" y=".5" width="{W - 1}" height="199" rx="18" fill="none" stroke="#30363d"/>
+  <text x="440" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#f0f6fc" letter-spacing="-.5">Olá, eu sou o <tspan fill="#34d399">Patrick</tspan></text>
+  <text x="440" y="120" text-anchor="middle" font-size="19" font-weight="600" fill="#c9d1d9">Desenvolvedor .NET · Web e Mobile</text>
+  <text x="440" y="150" text-anchor="middle" font-size="15" fill="#8b949e">Crio produtos de ponta a ponta: do banco de dados à loja de aplicativos.</text>
 </svg>
 """
 with open(os.path.join(SAIDA, "assets", "cabecalho.svg"), "w", encoding="utf-8") as f:
     f.write(cab)
+
+# Botões de navegação (imagens separadas: cada um ganha seu próprio link no README;
+# links dentro de um SVG não funcionam no GitHub, que exibe o SVG como imagem)
+for arquivo, texto, cor in [
+    ("ir-imperio-financas.svg", "Império Finanças", "#34d399"),
+    ("ir-preco-no-posto.svg", "Preço no Posto", "#4c9ee8"),
+    ("ir-discipline-se.svg", "Discipline-se", "#3ccf86"),
+]:
+    chip = f"""<svg xmlns="http://www.w3.org/2000/svg" width="196" height="40" viewBox="0 0 196 40" font-family="{FONTE}">
+  <rect x=".75" y=".75" width="194.5" height="38.5" rx="19.25" fill="#0d1117"/>
+  <rect x=".75" y=".75" width="194.5" height="38.5" rx="19.25" fill="{cor}" fill-opacity=".14" stroke="{cor}" stroke-opacity=".6" stroke-width="1.5"/>
+  <text x="88" y="25.5" text-anchor="middle" font-size="14" font-weight="600" fill="{cor}">{texto}</text>
+  <path d="M168 15v10m-4.5-4.5L168 25l4.5-4.5" fill="none" stroke="{cor}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+"""
+    with open(os.path.join(SAIDA, "assets", arquivo), "w", encoding="utf-8") as f:
+        f.write(chip)
 
 # Capturas: mesma proporção (9:19,5), mesma largura, cantos arredondados e borda
 LARG, ALT, RAIO, BORDA = 300, 650, 30, 5

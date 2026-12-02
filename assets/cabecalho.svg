@@ -1,26 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
   <defs>
     <radialGradient id="a" cx="12%" cy="10%" r="55%"><stop offset="0" stop-color="#10b981" stop-opacity=".45"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
     <radialGradient id="b" cx="55%" cy="120%" r="55%"><stop offset="0" stop-color="#2f7dc0" stop-opacity=".45"/><stop offset="1" stop-color="#2f7dc0" stop-opacity="0"/></radialGradient>
     <radialGradient id="d" cx="95%" cy="15%" r="50%"><stop offset="0" stop-color="#0d6d8f" stop-opacity=".6"/><stop offset="1" stop-color="#0d6d8f" stop-opacity="0"/></radialGradient>
     <pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".06"/></pattern>
-    <clipPath id="c"><rect width="880" height="250" rx="18"/></clipPath>
+    <clipPath id="c"><rect width="880" height="200" rx="18"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="880" height="250" fill="#0d1117"/>
-    <rect width="880" height="250" fill="url(#p)"/>
-    <rect width="880" height="250" fill="url(#a)"/><rect width="880" height="250" fill="url(#b)"/><rect width="880" height="250" fill="url(#d)"/>
+    <rect width="880" height="200" fill="#0d1117"/>
+    <rect width="880" height="200" fill="url(#p)"/>
+    <rect width="880" height="200" fill="url(#a)"/><rect width="880" height="200" fill="url(#b)"/><rect width="880" height="200" fill="url(#d)"/>
   </g>
-  <rect x=".5" y=".5" width="879" height="249" rx="18" fill="none" stroke="#30363d"/>
-  <text x="440" y="92" text-anchor="middle" font-size="44" font-weight="800" fill="#f0f6fc" letter-spacing="-.5">Olá, eu sou o <tspan fill="#34d399">Patrick</tspan></text>
-  <text x="440" y="128" text-anchor="middle" font-size="19" font-weight="600" fill="#c9d1d9">Desenvolvedor .NET · Web e Mobile</text>
-  <text x="440" y="156" text-anchor="middle" font-size="15" fill="#8b949e">Crio produtos de ponta a ponta: do banco de dados à loja de aplicativos.</text>
-  <g font-size="13" font-weight="600" text-anchor="middle">
-    <rect x="214" y="182" width="140" height="30" rx="15" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".6"/>
-    <text x="284" y="202" fill="#34d399">Império Finanças</text>
-    <rect x="370" y="182" width="140" height="30" rx="15" fill="#4c9ee8" fill-opacity=".14" stroke="#4c9ee8" stroke-opacity=".6"/>
-    <text x="440" y="202" fill="#4c9ee8">Preço no Posto</text>
-    <rect x="526" y="182" width="140" height="30" rx="15" fill="#3ccf86" fill-opacity=".14" stroke="#3ccf86" stroke-opacity=".6"/>
-    <text x="596" y="202" fill="#3ccf86">Discipline-se</text>
-  </g>
+  <rect x=".5" y=".5" width="879" height="199" rx="18" fill="none" stroke="#30363d"/>
+  <text x="440" y="82" text-anchor="middle" font-size="44" font-weight="800" fill="#f0f6fc" letter-spacing="-.5">Olá, eu sou o <tspan fill="#34d399">Patrick</tspan></text>
+  <text x="440" y="120" text-anchor="middle" font-size="19" font-weight="600" fill="#c9d1d9">Desenvolvedor .NET · Web e Mobile</text>
+  <text x="440" y="150" text-anchor="middle" font-size="15" fill="#8b949e">Crio produtos de ponta a ponta: do banco de dados à loja de aplicativos.</text>
 </svg>

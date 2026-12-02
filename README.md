@@ -1,5 +1,9 @@
 <div align="center">
   <img src="assets/cabecalho.svg" width="100%" alt="Olá, eu sou o Patrick. Desenvolvedor .NET, Web e Mobile." />
+  <br /><br />
+  <a href="#imperio-financas"><img src="assets/ir-imperio-financas.svg" height="40" alt="Ir para Império Finanças" /></a>&nbsp;
+  <a href="#preco-no-posto"><img src="assets/ir-preco-no-posto.svg" height="40" alt="Ir para Preço no Posto" /></a>&nbsp;
+  <a href="#discipline-se"><img src="assets/ir-discipline-se.svg" height="40" alt="Ir para Discipline-se" /></a>
 </div>
 
 <br />
@@ -16,6 +20,7 @@
 
 <!-- ───────────────────────────── 01 · Império Finanças ───────────────────────────── -->
 
+<a id="imperio-financas"></a>
 <a href="https://imperiofinancas.com.br">
   <img src="assets/imperio-financas.svg" width="100%" alt="Império Finanças: seu dinheiro sob controle" />
 </a>
@@ -52,6 +57,7 @@ App de finanças pessoais publicado na web, como PWA e como app Android.
 
 <!-- ───────────────────────────── 02 · Preço no Posto ───────────────────────────── -->
 
+<a id="preco-no-posto"></a>
 <a href="https://github.com/patricksbraz/PrecoNoPosto-Web">
   <img src="assets/preco-no-posto.svg" width="100%" alt="Preço no Posto: o combustível mais barato perto de você" />
 </a>
@@ -79,6 +85,7 @@ App colaborativo para encontrar o combustível mais barato em tempo real.
 
 <!-- ───────────────────────────── 03 · Discipline-se ───────────────────────────── -->
 
+<a id="discipline-se"></a>
 <img src="assets/discipline-se.svg" width="100%" alt="Discipline-se: bata o ponto dos seus hábitos" />
 
 <p align="center">
